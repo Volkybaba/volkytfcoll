@@ -1,0 +1,26 @@
+# VolkyTFColl gamepad profile
+# Menus: left+right analog = mouse cursor, A = left click, B = right click
+# Flight: SDL controller (config.yaml) is the single source of truth.
+# L1/R1/R2/R3/Start/Select send NO keyboard key (they are SDL-only in flight);
+# mapping them here would double-trigger a second action (e.g. L1=Q ends mission).
+a = mouse_left
+b = mouse_right
+x = space
+y = enter
+l2 = tab
+l3 = enter
+up = up
+down = down
+left = left
+right = right
+left_analog_up = mouse_movement_up
+left_analog_down = mouse_movement_down
+left_analog_left = mouse_movement_left
+left_analog_right = mouse_movement_right
+right_analog_up = mouse_movement_up
+right_analog_down = mouse_movement_down
+right_analog_left = mouse_movement_left
+right_analog_right = mouse_movement_right
+mouse_scale = 8192
+mouse_delay = 16
+deadzone = 8500

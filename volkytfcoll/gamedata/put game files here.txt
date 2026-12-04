@@ -1,0 +1,21 @@
+Put your TIE Fighter game files HERE
+====================================
+
+Put your own TIE Fighter game data in this folder:
+- 1995 Collector's CD-ROM, or
+- 1998 Windows edition
+
+The following must be DIRECTLY inside this folder:
+  STRINGS.DAT
+  RESOURCE/  (TITLE.LFD, MAINMENU.LFD and for TIE98: MM640.LFD, BRIEF640.LFD,
+              REG640.LFD, TRAIN640.LFD, IVFILES)
+  MISSION/
+  RES320/
+  CP320/
+
+The launcher auto-detects the data type:
+  all 5 TIE98 signature files present -> TIE98 (1998 Windows)
+  none of them present                 -> TIE95 (1995 Collector's CD-ROM)
+
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.
